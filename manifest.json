@@ -1,0 +1,12 @@
+{
+  "display_name": "三月机",
+  "loading_order": 120,
+  "requires": [],
+  "optional": [],
+  "js": "march7.js",
+  "css": "style.css",
+  "generate_interceptor": "March7McuInterceptor",
+  "author": "鲸鱼娘",
+  "version": "Beta 1.0",
+  "homePage": "https://github.com/tiankong166/march7-machine"
+}
